@@ -1,0 +1,22 @@
+{
+  "id": "/aegiscore-pro",
+  "name": "AegisCore Pro — Control y Auditoría de Agentes IA",
+  "short_name": "AegisCore",
+  "description": "Plano de control determinista, Kill-Switch, pruebas ASEval y auditoría SHA-256 para agentes autónomos.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070c16",
+  "theme_color": "#0b1220",
+  "lang": "es",
+  "categories": ["security", "developer", "utilities"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
